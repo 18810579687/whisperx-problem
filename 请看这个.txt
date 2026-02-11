@@ -1,0 +1,15 @@
+whisperx_large_v3_export是主文件,用哪个venv都可以
+模型位置在model下
+使用whisper large-v3+Speaker diarization 3.1
+当然也有其他模型
+vocals.wav是测试样本
+有明显的说话人识别错误,两句都判定为一个人说的问题
+之前成功过，突然又不行了
+我的显卡是RTX5090+CUDA12.8
+使用torch2.8.0+cu128
+最好的环境搭配(您建立环境)
+pip install whisperx
+pip uninstall(是这么拼吧) torch...
+pip install "torch==2.8.0+cu128"
+反正就是安装whisperx和torch 2.8.0 cuda12.8就行了
+节省空间模型就不打包了
